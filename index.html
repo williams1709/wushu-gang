@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0d18">
+  <meta name="description" content="Open the Wushu Gang Minecraft server dashboard.">
+  <title>Wushu Gang · WushuHost</title>
+  <style>
+    :root { color-scheme: dark; font-family: Inter, Segoe UI, Arial, sans-serif; background: #0b0d18; color: #f4f1ff; }
+    * { box-sizing: border-box; }
+    body { min-height: 100vh; margin: 0; display: grid; place-items: center; padding: 24px; background: radial-gradient(ellipse at 50% 0%, #31205b 0%, #151327 42%, #0b0d18 78%); }
+    main { width: min(100%, 560px); padding: 42px 32px; text-align: center; border: 1px solid #40366d; border-radius: 22px; background: rgba(20, 19, 39, .92); box-shadow: 0 24px 80px #05050c99; }
+    .mark { width: 76px; height: 76px; margin: 0 auto 22px; display: grid; place-items: center; border-radius: 22px; color: white; font-size: 32px; font-weight: 800; background: linear-gradient(145deg, #a57aff, #6855e8); box-shadow: 0 10px 35px #775bec55; }
+    .eyebrow { color: #b99fff; letter-spacing: .17em; font-size: 12px; font-weight: 700; }
+    h1 { margin: 12px 0; font-size: clamp(30px, 7vw, 44px); }
+    p { margin: 0 auto 26px; max-width: 400px; color: #bcb9cf; line-height: 1.65; }
+    a { display: inline-block; padding: 14px 24px; border-radius: 12px; color: #100d1d; background: #a17aff; font-weight: 750; text-decoration: none; }
+    a:hover, a:focus-visible { background: #b49aff; outline: 3px solid #d7c8ff55; outline-offset: 3px; }
+    #status { margin-top: 20px; color: #9290a6; font-size: 13px; }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="mark" aria-hidden="true">W</div>
+    <div class="eyebrow">WUSHUHOST</div>
+    <h1>Wushu Gang</h1>
+    <p>Your Minecraft server dashboard is opening.</p>
+    <a id="open-dashboard" href="https://holes-relation-nyc-assignment.trycloudflare.com/login.html">Open WushuHost</a>
+    <div id="status" role="status" aria-live="polite">Connecting…</div>
+  </main>
+  <script>
+    const dashboardUrl = "https://holes-relation-nyc-assignment.trycloudflare.com/login.html";
+    document.getElementById("open-dashboard").href = dashboardUrl;
+    window.setTimeout(() => { window.location.replace(dashboardUrl); }, 1600);
+    window.setTimeout(() => { document.getElementById("status").textContent = "If you are not redirected, use the button above."; }, 4500);
+  </script>
+</body>
+</html>
